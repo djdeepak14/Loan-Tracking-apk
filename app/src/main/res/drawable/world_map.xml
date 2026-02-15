@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="800dp"
+    android:height="400dp"
+    android:viewportWidth="800"
+    android:viewportHeight="400">
+
+  <path
+      android:fillColor="#c0c0c0"
+      android:pathData="M400,0 L400,400 M0,200 L800,200"/>
+
+  <!-- North America -->
+  <path
+      android:fillColor="#a0a0a0"
+      android:pathData="M100,50 L150,50 L200,100 L250,50 L300,50 L300,150 L200,200 L100,150 Z"/>
+
+  <!-- South America -->
+  <path
+      android:fillColor="#a0a0a0"
+      android:pathData="M200,220 L300,220 L250,350 Z"/>
+
+  <!-- Europe -->
+  <path
+      android:fillColor="#a0a0a0"
+      android:pathData="M350,50 L450,50 L450,150 L350,150 Z"/>
+
+  <!-- Asia -->
+  <path
+      android:fillColor="#a0a0a0"
+      android:pathData="M470,50 L650,50 L650,200 L470,200 Z"/>
+
+  <!-- Africa -->
+  <path
+      android:fillColor="#a0a0a0"
+      android:pathData="M350,170 L480,170 L420,320 Z"/>
+
+  <!-- Australia -->
+  <path
+      android:fillColor="#a0a0a0"
+      android:pathData="M600,250 L700,250 L650,320 Z"/>
+
+</vector>
