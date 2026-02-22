@@ -16,17 +16,6 @@ A simple, modern, and intuitive Android application built with Jetpack Compose t
     - A personalized welcome screen.
     - Support for both Light and Dark themes.
 - **Local Data Storage**: All data is securely stored locally on your device using the Room database.
-
-## 📸 Screenshots
-
-*(It's highly recommended to add screenshots of your app here to showcase the UI. You can add images like this:)*
-
-| Light Mode | Dark Mode |
-| :---: | :---: |
-| *Screenshot_1.png* | *Screenshot_2.png* |
-| *Screenshot_3.png* | *Screenshot_4.png* |
-
-
 ## 🛠️ Tech Stack
 
 - **UI**: [Jetpack Compose](https://developer.android.com/jetpack/compose) for building the entire UI with a declarative approach.
